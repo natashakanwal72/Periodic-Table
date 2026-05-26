@@ -1,0 +1,16 @@
+body{
+    background-color: rgb(228, 219, 160);
+}
+
+h1{
+    color: coral;
+    column-rule-color: chartreuse;
+   
+
+}
+
+
+
+
+
+<link rel="stylesheet" href="style.css"> 
